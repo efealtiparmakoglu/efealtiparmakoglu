@@ -1,121 +1,41 @@
-![Efe Altıparmakoğlu — Yazılım, sistemler, yaratıcı kod](../assets/header.svg)
+<a href="https://efealtiparmakoglu.bananashosting.com"><img src="../assets/bananas/skopje.gif" alt="Efe Altıparmakoğlu · Bananas Hosting · Gün batımında Üsküp" width="100%"></a>
 
-[English](../README.md) · **Türkçe** · [Proje kataloğu](../PROJECTS.md) · [Sinema galerisi](cinema-gallery.md)
+<p align="center">
+  <a href="https://github.com/efealtiparmakoglu"><b>English</b></a> · <a href="https://efealtiparmakoglu.bananashosting.com"><b>Portfolyo</b></a> · <a href="https://apps.apple.com/tr/developer/efe-altiparmakoglu/id1888110169"><b>App Store</b></a> · <a href="https://www.linkedin.com/in/efealtiparmakoglu"><b>LinkedIn</b></a>
+</p>
 
-# Merhaba, ben Efe.
+## <img src="../assets/bananas/banana.png" width="22" alt=""> Selam, ben Efe.
 
-Üsküp'te yazılım mühendisliği öğrencisi ve [Bananas Hosting](https://bananashosting.com) kurucu ortağıyım. Günlük işlerimde Linux sistem yönetimi, Python/PHP geliştirme, sunucu altyapısı ve müşteri ihtiyaçları bir araya geliyor. Kendi projelerimde geliştirici araçları yazıyor; matematiği grafik, hareket ve ses üzerinden keşfediyorum.
+[Bananas Hosting](https://bananashosting.com)’in kurucu ortağıyım. 2023’ten beri Linux sunucularımızı yönetiyor, Python ve PHP ile araçlar geliştiriyor, altyapımızı kullanan müşterilerle doğrudan konuşuyorum. Üsküp’te Kiril ve Metodi Üniversitesinde yazılım mühendisliği okuyorum.
 
-[Portfolyo](https://efealtiparmakoglu.bananashosting.com) · [LinkedIn](https://www.linkedin.com/in/efealtiparmakoglu) · [E-posta](mailto:efealtiparmakoglu@bananashosting.com)
+Swift ile [iOS uygulamaları](https://apps.apple.com/tr/developer/efe-altiparmakoglu/id1888110169) da geliştiriyorum. [MileSpindle](https://apps.apple.com/tr/app/id6816278970) ile araç masraflarını takip edebilir, [PaperGauge](https://apps.apple.com/tr/app/id6828949147) ile büyük bir PDF’yi evdeki yazıcıdan parça parça çıkarabilirsin.
 
-## Geliştirdiğim ve işlettiğim işler
+<img src="../assets/bananas/tools.png" width="100%" alt="Linux, Docker, Python, PHP, Swift, Rust, Git, Blender">
 
-**Bananas Hosting'i 2023'te kurduk.** Rolüm teknik altyapı, sunucu yönetimi, müşteri ilişkileri ve büyüme stratejisini kapsıyor. Müşterilerin kullandığı bir hizmet üzerinde çalışmak, yazılıma yaklaşımımı şekillendiriyor: ihtiyacı anlamak, işe yarayan bir sistem kurmak ve bakımını sürdürebilmek.
+## <img src="../assets/bananas/play.png" width="22" alt=""> Kodun görüntüsü ve sesi
 
-| Odak | Çalışmalar |
-| --- | --- |
-| Altyapı | Linux sistem yönetimi, hosting hizmetleri ve sunucu operasyonları |
-| Yazılım | Python ve PHP ağırlıklı backend geliştirme ve otomasyon |
-| Girişimcilik | Teknik ihtiyaçları hizmete dönüştürme, müşteri desteği ve şirketin gelişimi |
+**[Wavecraft](https://efealtiparmakoglu.github.io/wavecraft/)**’ta sesi açıp denizi dalgalandır. Duyduğun sesi ekranda gördüğün dalgalar üretiyor.
 
-[Geçmişim ve çalışmalarım hakkında daha fazlası →](https://efealtiparmakoglu.bananashosting.com)
+<p align="center">
+  <a href="https://efealtiparmakoglu.github.io/wavecraft/"><img src="../assets/bananas/wavecraft.gif" alt="Wavecraft · Etkileşimli okyanusu aç" width="49%"></a>
+  <a href="https://github.com/efealtiparmakoglu/gargantua-cinema"><img src="../assets/bananas/gargantua.gif" alt="Gargantua · Kara delik çevresinde ışık nasıl bükülür" width="49%"></a>
+</p>
 
-## Önce çalışan bir şey dene
+<p align="center">
+  <a href="https://github.com/efealtiparmakoglu/silicon-cinema"><img src="../assets/bananas/silicon.gif" alt="Silicon Cinema · 32 bit işlemci, assembler ve derleyici" width="49%"></a>
+  <a href="https://github.com/efealtiparmakoglu/lzf"><img src="../assets/bananas/lzf.gif" alt="LZF · Rust ile dosya sıkıştırma" width="49%"></a>
+</p>
 
-**[Wavecraft'ı aç →](https://efealtiparmakoglu.github.io/wavecraft/)** — Gerstner dalgaları ve sentezlenen deniz sesiyle WebGL okyanusu. Tarayıcıda aç, deniz durumunu seç ve keşfet.
+<p align="center">
+  <a href="https://github.com/efealtiparmakoglu/wavecraft"><b>Kaynak kod</b></a> · <a href="cinema-gallery.md"><b>Sinema galerisi</b></a> · <a href="https://github.com/efealtiparmakoglu/linkage-studio/releases/latest"><b>Blender</b></a>
+</p>
 
-## Seçtiğim projeler
+## <img src="../assets/bananas/bars.png" width="22" alt=""> Depolarımda neler var?
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/wavecraft"><img src="../assets/wavecraft-preview.png" width="100%" alt="Interactive ocean / WebGL + Web Audio" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/wavecraft">wavecraft</a></h3>
-      <sub>Interactive ocean / WebGL + Web Audio</sub><br /><br />
-      Tarayıcıda dalga simülasyonu ve dalgalardan sentezlenen deniz sesi.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/lzf"><img src="../assets/lzf-card.svg" width="100%" alt="File compression / Rust" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/lzf">lzf</a></h3>
-      <sub>File compression / Rust</sub><br /><br />
-      LZ77 + Huffman, CRC-32 kontrolü ve kendi LZF1 dosya biçimi.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/silicon-cinema"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/silicon-cinema/main/renders/starfield.gif" width="100%" alt="A computer from scratch / Python" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/silicon-cinema">silicon-cinema</a></h3>
-      <sub>A computer from scratch / Python</sub><br /><br />
-      32-bit CPU, assembler ve CIN derleyicisi; her piksel kendi programından.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/blender-json-cinema"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/blender-json-cinema/main/assets/profile.png" width="100%" alt="Procedural worlds / Blender" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/blender-json-cinema">blender-json-cinema</a></h3>
-      <sub>Procedural worlds / Blender</sub><br /><br />
-      JSON parametrelerinden arazi, atmosfer, ışık ve kamera hareketi.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/linkage-studio"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/linkage-studio/main/renders/walk_profile.gif" width="100%" alt="Walking machines / Kinematics" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/linkage-studio">linkage-studio</a></h3>
-      <sub>Walking machines / Kinematics</sub><br /><br />
-      Jansen mekanizmasının kapalı-form çözümüyle çalışan Blender eklentisi.
-      <br /><br /><a href="https://github.com/efealtiparmakoglu/linkage-studio/releases/latest/download/linkage_studio.zip">Blender eklentisini indir →</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/gargantua-cinema"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/gargantua-cinema/main/renders/gargantua_profile.gif" width="100%" alt="Black-hole lensing / Simulation" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/gargantua-cinema">gargantua-cinema</a></h3>
-      <sub>Black-hole lensing / Simulation</sub><br /><br />
-      Schwarzschild geodeziklerinden ışık bükülmesi ve akresyon diski.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/lightning-cinema"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/lightning-cinema/main/renders/lightning_profile.gif" width="100%" alt="Lightning / Simulation" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/lightning-cinema">lightning-cinema</a></h3>
-      <sub>Lightning / Simulation</sub><br /><br />
-      Dielektrik kırılma modelinden kademeli lider ve dönüş stroku; sahne akımın kendisiyle aydınlanıyor.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/efealtiparmakoglu/chladni-cinema"><img src="https://raw.githubusercontent.com/efealtiparmakoglu/chladni-cinema/main/renders/chladni_profile.gif" width="100%" alt="Chladni figures / Wave physics" /></a><br />
-      <h3><a href="https://github.com/efealtiparmakoglu/chladni-cinema">chladni-cinema</a></h3>
-      <sub>Chladni figures / Wave physics</sub><br /><br />
-      2B dalga denklemiyle çözülen plakada kumun nodal çizgilere göçü.
-    </td>
-  </tr>
-</table>
+Hosting tarafında uğraştığım işler burada da karşına çıkıyor. [backupry](https://github.com/efealtiparmakoglu/backupry) ile rsync yedeklerini takip edebilir, [dnsprobe](https://github.com/efealtiparmakoglu/dnsprobe) ile bir DNS sorgusunun hangi sunuculardan geçtiğini görebilirsin. Bir programın nasıl çalıştığını anlamak için de [Python ile 32 bitlik bir işlemci yazdım](https://github.com/efealtiparmakoglu/silicon-cinema).
 
-[Tüm açık projeleri keşfet →](../PROJECTS.md) · [Sinema galerisini gez →](cinema-gallery.md)
+<a href="../PROJECTS.md"><img src="../assets/bananas/languages.tr.svg" alt="Ana dile göre açık depolar. Tüm kataloğu aç." width="100%"></a>
 
-## Bu işleri birleştiren şey
-
-- **Sistemler:** Linux servisleri, backend geliştirme, konteynerler ve günlük işleri kolaylaştıran otomasyon.
-- **Araçlar:** Python, Rust ve Go ile odaklı komut satırı uygulamaları; çoğunda yalnızca standart kütüphane.
-- **Yaratıcı kod:** render motorları, emülatörler, sayısal simülasyonlar ve prosedürel animasyon.
-
-Mekanizmasını inceleyebildiğim projeleri seviyorum: adımlarını takip edebildiğin bir derleyici, içini açabildiğin bir sıkıştırıcı ya da hareketini denklemlerden alan bir sahne.
-
-**Sinema serisinin tek kuralı şu:** her iddia bir sayısal kapıdan geçmek zorunda. Fizik düz Python'da çözülüyor, Blender yalnızca çözümü taşıyor, hiçbir şey elle yumuşatılmıyor — yıldırım bir dielektrik kırılma modeli, plakadaki kum bir dalga denklemi, ferrofluid dikenleri manyetohidrodinamik bir kararsızlık.
-
-## Kısa yolculuğum
-
-| Dönem | Adım |
-| --- | --- |
-| 2019–2023 | TEV Orhan Çetin Fen Lisesi; mining ve kriptografi üzerine ilk çalışmalar |
-| 2023–2024 | 13 platforma ulaşan ilk e-ticaret girişimi |
-| 2023–bugün | Bananas Hosting kurucu ortaklığı |
-| Hâlen | Üsküp Kiril ve Metodi Üniversitesi'nde yazılım mühendisliği eğitimi |
-
-## Kullandığım teknolojiler
-
-| Alan | Teknolojiler |
-| --- | --- |
-| Altyapı ve backend | Linux · Docker · Nginx · PHP · shell |
-| Geliştirici araçları ve sistemler | Python · Rust · Go · C |
-| Web ve uygulamalar | TypeScript · JavaScript · Swift |
-| Grafik ve simülasyon | Blender · NumPy · WebGL · GLSL · Web Audio |
-
----
-
-Üsküp Kiril ve Metodi Üniversitesi'nde yazılım mühendisliği okuyorum. 2023'ten beri Bananas Hosting'i geliştiriyor ve işletiyorum.
+<p align="center">
+  <a href="../PROJECTS.md"><b>Tüm projeler</b></a> · <a href="https://bananashosting.com"><b>Bananas Hosting</b></a> · <a href="mailto:efealtiparmakoglu@bananashosting.com"><b>E-posta</b></a>
+</p>
