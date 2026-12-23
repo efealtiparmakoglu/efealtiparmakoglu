@@ -65,11 +65,10 @@ def catalog(owner, records):
     lines += ['', '## Browse by language · Dile göre göz at', '',
               f'**{len(records)} public repositories** · {date.today().isoformat()}', '']
     for lang, repos in sorted(groups.items(), key=lambda item: (-len(item[1]), item[0])):
-        lines += ['<details>', f'<summary><b>{lang}</b> · {len(repos)}</summary>', '',
-                  '| Project | Description |', '| --- | --- |']
+        lines += ['<details>', f'<summary><b>{lang}</b> · {len(repos)}</summary>', '']
         for repo in sorted(repos, key=lambda r: r['name'].lower()):
             desc = (repo['description'] or '—').replace('|', r'\|').replace('\n', ' ')
-            lines.append(f"| [{repo['name']}]({repo['url']}) | {desc} |")
+            lines.append(f"- **[{repo['name']}]({repo['url']})** · {desc}")
         lines += ['', '</details>', '']
     return '\n'.join(lines)
 
