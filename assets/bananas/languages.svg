@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 232" width="800" height="232">
-<title>132 PUBLIC REPOS · Primary language</title>
+<title>131 PUBLIC REPOS · Primary language</title>
 <rect width="800" height="232" fill="#0a0d1e"/>
 <style>text{font-family:Menlo,Consolas,monospace;fill:#fff4cc;font-weight:bold}@media(prefers-reduced-motion:no-preference){.pulse{animation:led 4s ease-in-out infinite}@keyframes led{0%,65%,100%{opacity:1}80%{opacity:.45}}}</style>
 <path d="M251 30v172" stroke="#302a47" stroke-width="2"/>
-<text x="26" y="98" font-size="86" style="fill:#ffca16">132</text>
+<text x="26" y="98" font-size="86" style="fill:#ffca16">131</text>
 <text x="29" y="139" font-size="23" letter-spacing="2">PUBLIC REPOS</text>
 <text x="29" y="186" font-size="18" style="fill:#b7b8cf">Primary language</text>
 <text x="274" y="44" font-size="22">Python</text>
@@ -89,7 +89,7 @@
 <rect x="685" y="92" width="8" height="17" fill="#23233b"/>
 <rect x="696" y="92" width="8" height="17" fill="#23233b"/>
 <rect x="707" y="92" width="8" height="17" fill="#23233b"/>
-<text x="773" y="108" text-anchor="end" font-size="22">19</text>
+<text x="773" y="108" text-anchor="end" font-size="22">20</text>
 <text x="274" y="140" font-size="22">Go</text>
 <rect x="432" y="124" width="8" height="17" fill="#ae99ff"/>
 <rect x="443" y="124" width="8" height="17" fill="#ae99ff"/>
@@ -149,8 +149,8 @@
 <text x="274" y="204" font-size="22">Other</text>
 <rect x="432" y="188" width="8" height="17" fill="#98a4be"/>
 <rect x="443" y="188" width="8" height="17" fill="#98a4be"/>
-<rect x="454" y="188" width="8" height="17" fill="#98a4be"/>
-<rect x="465" y="188" width="8" height="17" fill="#98a4be" class="pulse" style="animation-delay:-2.5s"/>
+<rect x="454" y="188" width="8" height="17" fill="#98a4be" class="pulse" style="animation-delay:-2.5s"/>
+<rect x="465" y="188" width="8" height="17" fill="#23233b"/>
 <rect x="476" y="188" width="8" height="17" fill="#23233b"/>
 <rect x="487" y="188" width="8" height="17" fill="#23233b"/>
 <rect x="498" y="188" width="8" height="17" fill="#23233b"/>
@@ -173,5 +173,5 @@
 <rect x="685" y="188" width="8" height="17" fill="#23233b"/>
 <rect x="696" y="188" width="8" height="17" fill="#23233b"/>
 <rect x="707" y="188" width="8" height="17" fill="#23233b"/>
-<text x="773" y="204" text-anchor="end" font-size="22">8</text>
+<text x="773" y="204" text-anchor="end" font-size="22">6</text>
 </svg>

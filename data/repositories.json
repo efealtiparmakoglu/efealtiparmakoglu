@@ -2,19 +2,18 @@
   {
     "name": "2048-terminal",
     "url": "https://github.com/efealtiparmakoglu/2048-terminal",
-    "description": "2048 in the terminal — the rules separated from the front end so they can be tested, ANSI colours, n",
+    "description": "Play 2048 in an ANSI terminal with game rules separated from the display.",
     "language": "C",
     "topics": [
       "c",
       "game",
       "puzzle"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "aes-vis",
     "url": "https://github.com/efealtiparmakoglu/aes-vis",
-    "description": "AES-128 step-by-step visualizer — GF(2^8) arithmetic, a runtime-generated S-box, the key schedule, a",
+    "description": "An illustrated walkthrough of AES-128.",
     "language": "TypeScript",
     "topics": [
       "aes",
@@ -22,43 +21,39 @@
       "education",
       "security",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "api-mock",
     "url": "https://github.com/efealtiparmakoglu/api-mock",
-    "description": "Run a local REST mock server from one JSON file — pure Go stdlib,",
+    "description": "Run a local mock REST API from a single JSON file.",
     "language": "Go",
     "topics": [
       "developer-tools",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "backupry",
     "url": "https://github.com/efealtiparmakoglu/backupry",
-    "description": "rsync backup profile manager — named profiles, run history, sha256 integrity verification, retention",
+    "description": "Manage rsync profiles, run history, integrity checks and retention.",
     "language": "Python",
     "topics": [
       "automation",
       "backup",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "bigint",
     "url": "https://github.com/efealtiparmakoglu/bigint",
-    "description": "Arbitrary-precision signed integers in C11 — sign/magnitude over",
+    "description": "A C11 library for signed integers of arbitrary precision.",
     "language": "C",
     "topics": [
       "algorithms",
       "c",
       "education"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "black-hole-simulator",
@@ -71,24 +66,22 @@
       "simulation",
       "threejs",
       "webgl"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "blender-interior",
     "url": "https://github.com/efealtiparmakoglu/blender-interior",
-    "description": "Blender 5.2 bina ic mekân: lobi, merdiven, resepsiyon - Cycles render",
+    "description": "A lobby, reception desk and staircase rendered in Blender Cycles.",
     "language": "Python",
     "topics": [
       "3d",
       "blender"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "blender-json-cinema",
     "url": "https://github.com/efealtiparmakoglu/blender-json-cinema",
-    "description": "JSON-driven procedural cinematic scene generator for Blender (Cycles) — one JSON in, one cinematic render out. No assets, no add-ons, 100% procedural.",
+    "description": "Generate a Blender scene from JSON settings for terrain, lighting and camera movement.",
     "language": "Python",
     "topics": [
       "3d",
@@ -96,67 +89,62 @@
       "procedural-generation",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "brickbreaker",
     "url": "https://github.com/efealtiparmakoglu/brickbreaker",
-    "description": "Procedural brick-breaker — deterministic frame simulation, seeded",
+    "description": "A brick-breaking game with deterministic frame simulation.",
     "language": "Python",
     "topics": [
       "game",
-      "linux"
-    ],
-    "empty": false
+      "python",
+      "simulation"
+    ]
   },
   {
     "name": "bytecode-vm",
     "url": "https://github.com/efealtiparmakoglu/bytecode-vm",
-    "description": "A stack bytecode VM in pure C — assembler, disassembler, interpreter, 17 opcodes. Zero dependencies.",
+    "description": "Assemble, disassemble and run programs on a stack machine written in C.",
     "language": "C",
     "topics": [
       "c",
       "developer-tools",
       "interpreter",
       "vm"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "calendar-ics",
     "url": "https://github.com/efealtiparmakoglu/calendar-ics",
-    "description": "iCalendar (RFC 5545) writer/parser in Go — recurrence expansion, conflict detection, folded lines. S",
+    "description": "Read and write iCalendar files, expand recurring events and detect conflicts.",
     "language": "Go",
     "topics": [
       "calendar",
       "data",
       "go",
       "ical"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "cert-inspect",
     "url": "https://github.com/efealtiparmakoglu/cert-inspect",
-    "description": "TLS/X.509 certificate inspector — summarize PEM/DER files or a live host's chain, order the chain, v",
+    "description": "Inspect certificates from local PEM or DER files and live TLS connections.",
     "language": "Go",
     "topics": [
       "go",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "chess-engine",
     "url": "https://github.com/efealtiparmakoglu/chess-engine",
-    "description": "Chess move generation verified by perft, an alpha-beta search",
+    "description": "Chess move generation with perft tests and alpha-beta search.",
     "language": "Rust",
     "topics": [
       "game",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "chladni-cinema",
@@ -174,33 +162,30 @@
       "python",
       "simulation",
       "wave-equation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "cipher-studio",
     "url": "https://github.com/efealtiparmakoglu/cipher-studio",
-    "description": "Classical cipher workbench — six ciphers, the statistics that break them, and attacks that actually ",
+    "description": "A workbench for six classical ciphers.",
     "language": "Python",
     "topics": [
       "cryptography",
       "education",
       "python",
       "security"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "cliphist-lite",
     "url": "https://github.com/efealtiparmakoglu/cliphist-lite",
-    "description": "Minimal clipboard history manager in pure Go — watch, list, search, copy-back. Zero dependencies.",
+    "description": "Save, search and recall clipboard entries from the terminal.",
     "language": "Go",
     "topics": [
       "cli",
       "go",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "coldiff",
@@ -213,65 +198,61 @@
       "diff",
       "python",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "commitlint-tr",
     "url": "https://github.com/efealtiparmakoglu/commitlint-tr",
-    "description": "Conventional commit message linter. Zero dependencies.",
+    "description": "Check commit subjects for a conventional type, scope, length and punctuation.",
     "language": "Python",
     "topics": [
       "conventional-commits",
       "developer-tools",
       "git",
-      "hooks"
-    ],
-    "empty": false
+      "python"
+    ]
   },
   {
     "name": "cosmos-cinema",
     "url": "https://github.com/efealtiparmakoglu/cosmos-cinema",
-    "description": "Gravitational N-body galaxy collision simulator from scratch — direct summation + leapfrog in NumPy, billions of pair interactions filmed as GIFs. Energy/momentum verified.",
+    "description": "Simulate two colliding galaxies with an N-body integrator in NumPy.",
     "language": "Python",
     "topics": [
-      "3d",
-      "blender",
-      "procedural-generation",
-      "rendering",
+      "galaxy",
+      "n-body",
+      "numpy",
+      "python",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "cronview",
     "url": "https://github.com/efealtiparmakoglu/cronview",
-    "description": "Crontab lines to human language with next-run calculation, validation and a tiny web demo — TypeScri",
+    "description": "Translate cron expressions into plain language and calculate the next run.",
     "language": "TypeScript",
     "topics": [
       "automation",
       "scheduling",
       "systems",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "csv-visualizer",
     "url": "https://github.com/efealtiparmakoglu/csv-visualizer",
-    "description": "Drag-and-drop CSV charting — entirely client-side, no uploads, no",
-    "language": null,
+    "description": "Drop a CSV into the browser to chart it locally.",
+    "language": "TypeScript",
     "topics": [
+      "charts",
       "csv",
-      "typescript",
-      "web"
-    ],
-    "empty": false
+      "data-visualization",
+      "typescript"
+    ]
   },
   {
     "name": "csvq",
     "url": "https://github.com/efealtiparmakoglu/csvq",
-    "description": "Query CSV files with a SQL subset — a hand-written SQL engine in pure Python, zero dependencies.",
+    "description": "Run a subset of SQL on CSV files with a Python query engine.",
     "language": "Python",
     "topics": [
       "cli",
@@ -279,33 +260,30 @@
       "python",
       "sql",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "dama-turk",
     "url": "https://github.com/efealtiparmakoglu/dama-turk",
-    "description": "Türk daması (Turkish draughts) — fixed-ruleset engine with a minimax",
+    "description": "A Turkish draughts engine with minimax search.",
     "language": "Python",
     "topics": [
       "board-game",
       "game",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "dedup",
     "url": "https://github.com/efealtiparmakoglu/dedup",
-    "description": "A content-hash duplicate file finder in pure Go — fast xxh64 pre-pass, SHA-256 verified, zero depend",
+    "description": "Find duplicate files by content and verify matches with SHA-256.",
     "language": "Go",
     "topics": [
       "cli",
       "go",
       "hashing",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "depgraph",
@@ -313,70 +291,65 @@
     "description": "Offline dependency-graph visualizer for npm / Go / Cargo trees.",
     "language": "TypeScript",
     "topics": [
-      "developer-tools",
-      "typescript"
-    ],
-    "empty": false
+      "dependency-graph",
+      "typescript",
+      "visualization"
+    ]
   },
   {
     "name": "dictz",
     "url": "https://github.com/efealtiparmakoglu/dictz",
-    "description": "Offline dictionary lookup over plain TSV files — exact, prefix and fuzzy search. Zero dependencies.",
+    "description": "Search a local TSV dictionary by exact spelling, prefix or similarity.",
     "language": "Python",
     "topics": [
       "cli",
       "python",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "diffpng",
     "url": "https://github.com/efealtiparmakoglu/diffpng",
-    "description": "Pixel-diff two PNGs into a heatmap image and a percent score —",
+    "description": "Compare two PNGs using a difference heat map and a percentage score.",
     "language": "Rust",
     "topics": [
       "developer-tools",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "dnsprobe",
     "url": "https://github.com/efealtiparmakoglu/dnsprobe",
-    "description": "Educational DNS resolver in pure Python — hand-built wire format, iterative referral walking from th",
+    "description": "A DNS resolver that builds packets and follows referrals in Python.",
     "language": "Python",
     "topics": [
       "dns",
       "networking",
       "python",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "dotenv-vault",
     "url": "https://github.com/efealtiparmakoglu/dotenv-vault",
-    "description": "Local encrypted vault for .env files — AES-256-CTR + HMAC-SHA256,",
+    "description": "Local encrypted storage for environment files.",
     "language": "Rust",
     "topics": [
       "developer-tools",
       "environment",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ebookshelf",
     "url": "https://github.com/efealtiparmakoglu/ebookshelf",
-    "description": "Local EPUB library organizer — read the metadata, find the covers, group by author or series, export",
+    "description": "Read EPUB metadata and group books by author or series.",
     "language": "Go",
     "topics": [
       "automation",
       "ebook",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "efealtiparmakoglu",
@@ -394,50 +367,46 @@
       "python",
       "rust",
       "software-engineering"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "envsafe",
     "url": "https://github.com/efealtiparmakoglu/envsafe",
-    "description": ".env linter and validator — syntax checks, type inference, example comparison. Values masked, secret",
+    "description": "Validate environment files against examples while masking values.",
     "language": "Rust",
     "topics": [
       "cli",
       "environment",
       "rust",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "exif-clean",
     "url": "https://github.com/efealtiparmakoglu/exif-clean",
-    "description": "Privacy-first metadata stripper for photos — pure Rust, zero dependencies, lossless.",
+    "description": "Remove embedded metadata from photos using a Rust command-line tool.",
     "language": "Rust",
     "topics": [
       "data",
       "exif",
       "metadata",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "expense-local",
     "url": "https://github.com/efealtiparmakoglu/expense-local",
-    "description": "Local-first expense tracker — IndexedDB storage, six default",
+    "description": "Track expenses in a browser using IndexedDB.",
     "language": "TypeScript",
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "f1-cinema",
     "url": "https://github.com/efealtiparmakoglu/f1-cinema",
-    "description": "Parametric 2024-spec F1 car built in code — ~110 procedural Blender parts, FIA dimension gates verified automatically, Cycles studio renders + turntable.",
+    "description": "Generate a parametric Formula 1 car in Blender and render a rotating studio view.",
     "language": "Python",
     "topics": [
       "3d",
@@ -445,13 +414,12 @@
       "procedural-generation",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "f16-cinema",
     "url": "https://github.com/efealtiparmakoglu/f16-cinema",
-    "description": "F-16C Fighting Falcon built entirely in code — lofted fuselage, AIM-9s, flickering afterburner, flying through clouds. Spec-verified, Cycles render.",
+    "description": "Build an F-16C model in Blender and animate its flight through clouds.",
     "language": "Python",
     "topics": [
       "3d",
@@ -459,8 +427,7 @@
       "procedural-generation",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ferrofluid-cinema",
@@ -478,47 +445,41 @@
       "python",
       "rosensweig",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "fluid-cinema",
     "url": "https://github.com/efealtiparmakoglu/fluid-cinema",
-    "description": "JSON-driven 2D Navier-Stokes fluid studio — fire, vortex streets and nebulae from one JSON file. From-scratch Stable Fluids in NumPy, GIF out.",
+    "description": "Render fire, vortices and nebulae from JSON scenes with a 2D fluid solver.",
     "language": "Python",
     "topics": [
-      "3d",
-      "blender",
-      "procedural-generation",
-      "rendering",
-      "simulation"
-    ],
-    "empty": false
+      "fluid-simulation",
+      "numpy",
+      "python",
+      "rendering"
+    ]
   },
   {
     "name": "font-preview",
     "url": "https://github.com/efealtiparmakoglu/font-preview",
-    "description": "Local font file previewer — load TTF/OTF/WOFF, inspect the SFNT",
+    "description": "Read font metadata and prepare glyph ranges and CSS for previews in TypeScript.",
     "language": "TypeScript",
     "topics": [
       "fonts",
       "typescript",
-      "typography",
-      "web"
-    ],
-    "empty": false
+      "typography"
+    ]
   },
   {
     "name": "fuzzyx",
     "url": "https://github.com/efealtiparmakoglu/fuzzyx",
-    "description": "Fuzzy string matching in Rust: Levenshtein with an early-exit",
+    "description": "Fuzzy string matching using Levenshtein distance.",
     "language": "Rust",
     "topics": [
       "algorithms",
       "education",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "game2048",
@@ -531,21 +492,19 @@
       "cli",
       "game",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ganttgen",
     "url": "https://github.com/efealtiparmakoglu/ganttgen",
-    "description": "Text to Gantt chart SVG — dependency arrows, milestones, three themes, and a validator that tells yo",
+    "description": "Turn text into SVG Gantt charts with milestones and dependencies.",
     "language": "TypeScript",
     "topics": [
       "automation",
       "project-management",
       "svg",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "gargantua-cinema",
@@ -559,93 +518,87 @@
       "general-relativity",
       "procedural",
       "ray-tracing"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "geoindex",
     "url": "https://github.com/efealtiparmakoglu/geoindex",
-    "description": "Quadtree spatial index in pure Go — bounding-box and k-nearest-neighbor",
+    "description": "A quadtree for bounding box and nearest neighbor queries.",
     "language": "Go",
     "topics": [
       "algorithms",
       "education",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "gitstat",
     "url": "https://github.com/efealtiparmakoglu/gitstat",
-    "description": "Offline contribution analytics from a local git history — author",
+    "description": "Analyze contributions offline from local Git history.",
     "language": "Python",
     "topics": [
+      "analytics",
       "developer-tools",
-      "filesystem",
       "git",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "habit-grid",
     "url": "https://github.com/efealtiparmakoglu/habit-grid",
-    "description": "Printable monthly habit-grid generator — pick a month, pick habits,",
+    "description": "Generate a printable habit tracker for any month.",
     "language": "TypeScript",
     "topics": [
       "education",
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "hashlab",
     "url": "https://github.com/efealtiparmakoglu/hashlab",
-    "description": "MD5, SHA-1 and SHA-256 implemented from scratch in C — RFC/FIPS known-answer vectors, per-round step",
+    "description": "C implementations of MD5, SHA-1 and SHA-256 with known-answer tests.",
     "language": "C",
     "topics": [
       "c",
       "cryptography",
       "education",
       "security"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "hexview",
     "url": "https://github.com/efealtiparmakoglu/hexview",
-    "description": "A fast, colorful, less-style hex viewer in pure C — zero dependencies beyond libc.",
+    "description": "Browse a file in hexadecimal with a terminal pager written in C.",
     "language": "C",
     "topics": [
       "c",
       "cli",
       "hexdump",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "histfz",
     "url": "https://github.com/efealtiparmakoglu/histfz",
-    "description": "Fuzzy search over your shell history — Smith-Waterman local alignment, so `gmtr` finds `git merge --",
+    "description": "Search shell history using fuzzy matching.",
     "language": "Rust",
     "topics": [
       "automation",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "httpserver",
     "url": "https://github.com/efealtiparmakoglu/httpserver",
-    "description": "HTTP/1.1 server on raw TCP sockets — no net/http, zero dependencies beyond Go stdlib.",
+    "description": "A small Go example that reads HTTP requests from a TCP socket and serves a few fixed routes.",
     "language": "Go",
     "topics": [
-      "developer-tools",
-      "go"
-    ],
-    "empty": false
+      "education",
+      "go",
+      "http",
+      "tcp"
+    ]
   },
   {
     "name": "image-optimizer",
@@ -655,44 +608,40 @@
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "imgconv",
     "url": "https://github.com/efealtiparmakoglu/imgconv",
-    "description": "Batch image converter in pure Rust — hand-rolled PNG, JPEG and WebP-lossless codecs. Zero dependenci",
+    "description": "Batch image conversion with PNG, JPEG and lossless WebP codecs.",
     "language": "Rust",
     "topics": [
       "data",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "imgsort",
     "url": "https://github.com/efealtiparmakoglu/imgsort",
-    "description": "Organize photos into folders by capture date — dry-run, conflict policies, per-year summary. The EXI",
+    "description": "Sort photos by capture date and preview changes before moving files.",
     "language": "Rust",
     "topics": [
       "automation",
       "exif",
       "metadata",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "jsonlq",
     "url": "https://github.com/efealtiparmakoglu/jsonlq",
-    "description": "Filter, transform and project JSON Lines with path expressions — a hand-written expression engine in",
+    "description": "Filter and transform JSON Lines using path expressions.",
     "language": "Go",
     "topics": [
       "cli",
       "go",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "kaos-atolyesi",
@@ -706,25 +655,24 @@
       "lyapunov",
       "procedural-animation",
       "rk4"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "kelimeavi",
     "url": "https://github.com/efealtiparmakoglu/kelimeavi",
-    "description": "Türkçe kelime oyunu — karışık harflerden gizli kelimeyi bul, Wordle tarzı puanlama. Sıfır bağımlılık",
+    "description": "Tarayıcıda çalışan Türkçe kelime oyunu. Karışık harflerden gizli kelimeyi bul.",
     "language": "TypeScript",
     "topics": [
       "game",
-      "python",
+      "turkish",
+      "typescript",
       "word-game"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "kelimeavi-py",
     "url": "https://github.com/efealtiparmakoglu/kelimeavi-py",
-    "description": "Turkish word game (Python) - scrambled letters, Wordle-style grading, offline",
+    "description": "Terminalde oynanan Türkçe kelime oyunu. Python ile yazıldı.",
     "language": "Python",
     "topics": [
       "cli",
@@ -732,8 +680,7 @@
       "game",
       "python",
       "word-game"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "kepler-orrery",
@@ -748,13 +695,12 @@
       "orrery",
       "procedural-animation",
       "solar-system"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "lander-cinema",
     "url": "https://github.com/efealtiparmakoglu/lander-cinema",
-    "description": "🛬 Lunar module that lands — bang-bang suicide-burn controller, touchdown at 1.00 m/s with 96% propellant left, retrograde tilt, throttlable gimbal engine. Gate-verified. Blender Cycles.",
+    "description": "Simulate a lunar lander’s descent and animate engine throttle and attitude in Blender.",
     "language": "Python",
     "topics": [
       "3d",
@@ -767,19 +713,18 @@
       "rendering",
       "simulation",
       "suicide-burn"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "licdetect",
     "url": "https://github.com/efealtiparmakoglu/licdetect",
-    "description": "Open-source license detector — reads a LICENSE file (or a source file",
+    "description": "Match phrases in a single license file against known license names.",
     "language": "Go",
     "topics": [
-      "developer-tools",
-      "go"
-    ],
-    "empty": false
+      "cli",
+      "go",
+      "license"
+    ]
   },
   {
     "name": "lightning-cinema",
@@ -797,8 +742,7 @@
       "python",
       "simulation",
       "storm"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "linkage-studio",
@@ -813,32 +757,29 @@
       "procedural-animation",
       "strandbeest",
       "walking-robot"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "loc-counter",
     "url": "https://github.com/efealtiparmakoglu/loc-counter",
-    "description": "Lines-of-code counter in pure Rust — 33 languages, comment/string aware, zero dependencies.",
+    "description": "Count source lines while accounting for comments and string literals.",
     "language": "Rust",
     "topics": [
       "cli",
       "rust",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "logparse",
     "url": "https://github.com/efealtiparmakoglu/logparse",
-    "description": "Web server access log analyzer in pure Rust — Common/Combined format, status distribution, top paths",
+    "description": "Summarize status codes and common paths in web server access logs.",
     "language": "Rust",
     "topics": [
       "data",
       "logs",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "lzf",
@@ -852,120 +793,111 @@
       "rust",
       "terminal",
       "zero-dependency"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "markdown-cv",
     "url": "https://github.com/efealtiparmakoglu/markdown-cv",
-    "description": "Markdown CV → themed single-file HTML → PDF via the browser's print",
+    "description": "Turn a Markdown CV into a themed HTML page ready to print as PDF.",
     "language": "TypeScript",
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "markov-text",
     "url": "https://github.com/efealtiparmakoglu/markov-text",
-    "description": "Order-N Markov chain text generator — feed it a local corpus, tune the",
+    "description": "Generate text using a Markov chain trained on a local corpus.",
     "language": "Python",
     "topics": [
       "algorithms",
       "education",
       "nlp",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "matops",
     "url": "https://github.com/efealtiparmakoglu/matops",
-    "description": "A dense matrix library written from scratch — no BLAS, no LAPACK,",
+    "description": "A dense matrix library implemented without BLAS or LAPACK.",
     "language": "C",
     "topics": [
       "algorithms",
       "c",
       "education"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "maze-cinema",
     "url": "https://github.com/efealtiparmakoglu/maze-cinema",
-    "description": "JSON-driven maze races: A* vs Dijkstra vs BFS animated side-by-side. Pure Python stdlib — zero pip dependencies, every pixel hand-rolled.",
+    "description": "Compare how A*, Dijkstra and breadth-first search explore a maze in a Python animation.",
     "language": "Python",
     "topics": [
-      "3d",
-      "blender",
-      "procedural-generation",
-      "rendering",
-      "simulation"
-    ],
-    "empty": false
+      "algorithms",
+      "animation",
+      "maze",
+      "pathfinding",
+      "python"
+    ]
   },
   {
     "name": "mdindex",
     "url": "https://github.com/efealtiparmakoglu/mdindex",
-    "description": "Markdown table-of-contents generator with GitHub-compatible anchors. Zero dependencies.",
+    "description": "Generate a Markdown table of contents with GitHub heading links.",
     "language": "JavaScript",
     "topics": [
       "cli",
-      "terminal",
-      "typescript"
-    ],
-    "empty": false
+      "javascript",
+      "markdown",
+      "table-of-contents"
+    ]
   },
   {
     "name": "memory-match",
     "url": "https://github.com/efealtiparmakoglu/memory-match",
-    "description": "Unicode memory-match game — emoji themes, difficulty levels, hot-seat",
+    "description": "An emoji matching game with multiple difficulty levels.",
     "language": "TypeScript",
     "topics": [
       "game",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "mempress",
     "url": "https://github.com/efealtiparmakoglu/mempress",
-    "description": "Controlled memory-pressure generator for OOM and reclaim testing — grow to a target size at a contro",
+    "description": "Generate controlled memory pressure to test memory reclamation.",
     "language": "C",
     "topics": [
       "c",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "minesweeper",
     "url": "https://github.com/efealtiparmakoglu/minesweeper",
-    "description": "Single-file offline Minesweeper — first-click-safe boards, flag",
+    "description": "Offline Minesweeper with a safe first click.",
     "language": "TypeScript",
     "topics": [
       "game",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "minigit",
     "url": "https://github.com/efealtiparmakoglu/minigit",
-    "description": "A from-scratch content-addressed version control system in pure Python — blob/tree/commit objects, b",
+    "description": "A small version control system with content-addressed blobs, trees and commits.",
     "language": "Python",
     "topics": [
       "developer-tools",
       "git",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "murmur-cinema",
     "url": "https://github.com/efealtiparmakoglu/murmur-cinema",
-    "description": "Four thousand birds at sunset — a real boids simulation where every bird solves the same equations each frame / Gün batımında 4.000 kuş — her karede aynı denklemleri çözen gerçek boids simülasyonu",
+    "description": "Four thousand simulated birds flock over a sunset landscape using the boids model.",
     "language": "Python",
     "topics": [
       "blender",
@@ -978,36 +910,33 @@
       "python",
       "simulation",
       "sunset"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "netstat-lite",
     "url": "https://github.com/efealtiparmakoglu/netstat-lite",
-    "description": "Socket table viewer in pure Rust — /proc parser (Linux) + netstat backend (macOS/BSD), process mappi",
+    "description": "Inspect socket tables on Linux, macOS and BSD.",
     "language": "Rust",
     "topics": [
       "rust",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "nqueens-lab",
     "url": "https://github.com/efealtiparmakoglu/nqueens-lab",
-    "description": "Compare heuristic solvers on the N-Queens problem — pure Go stdlib,",
+    "description": "Compare heuristic solvers for the N-Queens problem.",
     "language": "Go",
     "topics": [
       "algorithms",
       "education",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ocean-cinema",
     "url": "https://github.com/efealtiparmakoglu/ocean-cinema",
-    "description": "Gerstner-wave ocean simulator from scratch in NumPy — dispersion, foam, glitter paths. Four moods of the sea as GIFs. Feeds ship-cinema.",
+    "description": "Render four sea states with Gerstner waves, foam and reflections in NumPy.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1015,24 +944,22 @@
       "procedural-generation",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "offline-notes",
     "url": "https://github.com/efealtiparmakoglu/offline-notes",
-    "description": "Local-first notes app — IndexedDB storage, markdown preview, JSON",
+    "description": "Save notes locally in IndexedDB and preview Markdown.",
     "language": "TypeScript",
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "orbit-cinema",
     "url": "https://github.com/efealtiparmakoglu/orbit-cinema",
-    "description": "🌌 The launch: functional rocket lifting off the engineered pad at night — altitude from the flight ODE, volumetric ground steam, plume glow. Blender Cycles.",
+    "description": "Animate a night launch in Blender with simulated flight, exhaust and ground steam.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1045,13 +972,12 @@
       "rendering",
       "simulation",
       "volumetric"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "otp-tool",
     "url": "https://github.com/efealtiparmakoglu/otp-tool",
-    "description": "TOTP/HOTP generator with the HMAC-SHA-1 written from scratch — RFC 4226 and RFC 6238 vectors, `otpau",
+    "description": "A TOTP and HOTP generator with RFC test vectors.",
     "language": "Rust",
     "topics": [
       "2fa",
@@ -1060,13 +986,12 @@
       "education",
       "rust",
       "security"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "pad-cinema",
     "url": "https://github.com/efealtiparmakoglu/pad-cinema",
-    "description": "🗼 Launch complex from code — tapered lattice tower, service arms, lightning masts, flame trench with 32° deflector, water deluge. 8 geometry gates. Blender Cycles.",
+    "description": "Generate a Blender launch site with a lattice tower, service arms and a flame trench.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1078,147 +1003,134 @@
       "python",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "palette-extractor",
     "url": "https://github.com/efealtiparmakoglu/palette-extractor",
-    "description": "Image palette tooling: RGB→HEX/HSL, WCAG contrast ratios, k-means colour",
+    "description": "Extract colors from images and measure WCAG contrast ratios.",
     "language": "TypeScript",
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "passman",
     "url": "https://github.com/efealtiparmakoglu/passman",
-    "description": "An offline password vault in Rust — Argon2id key derivation, ChaCha20-Poly1305 encryption, single-fi",
+    "description": "An offline password vault written in Rust.",
     "language": "Rust",
     "topics": [
       "cli",
       "rust",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "passstrength",
     "url": "https://github.com/efealtiparmakoglu/passstrength",
-    "description": "Offline password strength checker — coverage-based pattern detection, honest crack-time estimates, a",
+    "description": "An offline password strength checker.",
     "language": "TypeScript",
     "topics": [
       "cryptography",
       "education",
       "security",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "patchwork",
     "url": "https://github.com/efealtiparmakoglu/patchwork",
-    "description": "A unified-diff reader/applier written from scratch — with an offset",
+    "description": "Read and apply unified diffs.",
     "language": "Rust",
     "topics": [
       "developer-tools",
       "diff",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "pathfinder",
     "url": "https://github.com/efealtiparmakoglu/pathfinder",
-    "description": "Watch A\\, Dijkstra and BFS race through the same maze in your",
+    "description": "Compare A*, Dijkstra and breadth-first search in the same maze.",
     "language": "TypeScript",
     "topics": [
       "algorithms",
       "education",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "pdftext",
     "url": "https://github.com/efealtiparmakoglu/pdftext",
-    "description": "Educational PDF text extractor in pure Rust — object scanner, FlateDecode, content-stream text opera",
+    "description": "An educational PDF text extractor written in Rust.",
     "language": "Rust",
     "topics": [
       "data",
       "pdf",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "playlist-m3u",
     "url": "https://github.com/efealtiparmakoglu/playlist-m3u",
-    "description": "Fix, sort and group local M3U playlists in Python — dead-path cleanup, ID3-aware titles, zero depend",
+    "description": "Sort M3U playlists, read ID3 titles and remove missing tracks.",
     "language": "Python",
     "topics": [
       "audio",
       "data",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "portscan-edu",
     "url": "https://github.com/efealtiparmakoglu/portscan-edu",
-    "description": "Educational TCP connect scanner in Go — authorized lab use, consent-gated, bounded concurrency. Stan",
+    "description": "An educational TCP networking exercise for authorized labs.",
     "language": "Go",
     "topics": [
-      "git",
+      "education",
       "go",
-      "systems"
-    ],
-    "empty": false
+      "networking"
+    ]
   },
   {
     "name": "procmeter",
     "url": "https://github.com/efealtiparmakoglu/procmeter",
-    "description": "Reads /proc and turns process and CPU data into readable lines — the",
+    "description": "Read CPU and process metrics from the Linux proc filesystem.",
     "language": "Rust",
     "topics": [
       "rust",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "qrgen",
     "url": "https://github.com/efealtiparmakoglu/qrgen",
-    "description": "A from-scratch QR Code generator in pure Python — Reed-Solomon, BCH codes, mask scoring, zero depend",
+    "description": "Generate QR codes in Python with error correction and mask scoring.",
     "language": "Python",
     "topics": [
       "cli",
       "python",
       "qrcode",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "quantum-cinema",
     "url": "https://github.com/efealtiparmakoglu/quantum-cinema",
-    "description": "From-scratch quantum computer simulator: 26-qubit statevector engine (1 GB RAM), Grover/QFT/Shor demos, verified by dense-matrix differential testing.",
+    "description": "A Python state vector simulator with visualizations of quantum circuits.",
     "language": "Python",
     "topics": [
-      "3d",
-      "blender",
-      "procedural-generation",
-      "rendering",
-      "simulation"
-    ],
-    "empty": false
+      "python",
+      "quantum-computing",
+      "simulation",
+      "visualization"
+    ]
   },
   {
     "name": "rail-cinema",
     "url": "https://github.com/efealtiparmakoglu/rail-cinema",
-    "description": "🛤️ Infinite railway generator — piecewise path math, UIC-60 rails, sleepers, ballast, catenary, speed-based superelevation. Blender Cycles.",
+    "description": "Generate railway tracks in Blender with curves, sleepers, ballast and overhead lines.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1231,13 +1143,12 @@
       "railway",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "railway-cinema",
     "url": "https://github.com/efealtiparmakoglu/railway-cinema",
-    "description": "🚂🛤️ The crossover: the functional locomotive rides the infinite engineered railway — no-slip rolling (θ = s/r), cant lean, world-space smoke. Day, sunset, night.",
+    "description": "Animate a steam locomotive on curved track in daylight, at sunset and at night.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1250,74 +1161,67 @@
       "rendering",
       "simulation",
       "train"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ray-cinema",
     "url": "https://github.com/efealtiparmakoglu/ray-cinema",
-    "description": "JSON-driven Monte Carlo path tracer from scratch in NumPy — glass, metals, DOF, ACES; verified by 9 analytic physics gates. No rendering libraries.",
+    "description": "A NumPy path tracer for JSON scenes with glass, metals and depth of field.",
     "language": "Python",
     "topics": [
-      "3d",
-      "blender",
-      "procedural-generation",
-      "rendering",
-      "simulation"
-    ],
-    "empty": false
+      "numpy",
+      "path-tracing",
+      "python",
+      "rendering"
+    ]
   },
   {
     "name": "readinglist",
     "url": "https://github.com/efealtiparmakoglu/readinglist",
-    "description": "A local reading list scheduled with SM-2 spaced repetition — add books, tag them, review with a 0–5 ",
+    "description": "Organize a reading list with tags and spaced repetition.",
     "language": "Go",
     "topics": [
       "automation",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "recipe-scaler",
     "url": "https://github.com/efealtiparmakoglu/recipe-scaler",
-    "description": "Scale recipe quantities with exact fraction arithmetic — unit conversion,",
+    "description": "Scale recipe quantities with exact fractions and convert units.",
     "language": "Python",
     "topics": [
       "automation",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "regextoy",
     "url": "https://github.com/efealtiparmakoglu/regextoy",
-    "description": "A from-scratch regex engine in plain Node.js — backtracking matcher, capture groups, zero dependenci",
+    "description": "A Node.js regular expression engine with capture groups and backtracking.",
     "language": "JavaScript",
     "topics": [
       "developer-tools",
-      "regex",
-      "typescript"
-    ],
-    "empty": false
+      "javascript",
+      "regex"
+    ]
   },
   {
     "name": "renamer",
     "url": "https://github.com/efealtiparmakoglu/renamer",
-    "description": "Batch file renamer with regex capture groups, collision detection and an undo script — dry-run by de",
+    "description": "Rename files in batches with previews, collision detection and undo.",
     "language": "Rust",
     "topics": [
       "cli",
       "regex",
       "rust",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "rocket-cinema",
     "url": "https://github.com/efealtiparmakoglu/rocket-cinema",
-    "description": "🚀 Two-stage rocket that actually flies — ascent ODE + Tsiolkovsky gate to 0.003%, gimbaled engine, real stage separation. No keyframes. Blender Cycles.",
+    "description": "Simulate a two-stage rocket ascent and animate engine steering and stage separation in Blender.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1330,13 +1234,12 @@
       "rocket",
       "simulation",
       "tsiolkovsky"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "rsa-lab",
     "url": "https://github.com/efealtiparmakoglu/rsa-lab",
-    "description": "RSA laboratory in pure Python — Miller-Rabin primality, key generation, CRT decryption, a live malle",
+    "description": "An educational Python implementation of RSA.",
     "language": "Python",
     "topics": [
       "asymmetric",
@@ -1345,40 +1248,36 @@
       "python",
       "rsa",
       "security"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "secretsplit",
     "url": "https://github.com/efealtiparmakoglu/secretsplit",
-    "description": "Shamir's Secret Sharing over GF(2⁸) — split a secret into shares that need a threshold to meet again",
+    "description": "Split a secret into shares with a configurable recovery threshold.",
     "language": "Go",
     "topics": [
       "cryptography",
       "education",
       "go",
       "security"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "semver-check",
     "url": "https://github.com/efealtiparmakoglu/semver-check",
-    "description": "Semantic version parser, validator, comparator and bumper. Rust, zero dependencies.",
+    "description": "Parse, compare and increment semantic versions from the command line.",
     "language": "Rust",
     "topics": [
-      "developer-tools",
-      "logs",
+      "cli",
       "rust",
       "semver",
       "versioning"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ship-cinema",
     "url": "https://github.com/efealtiparmakoglu/ship-cinema",
-    "description": "Ships sailing on real ocean physics — imports the ocean-cinema Gerstner engine, samples the wave field at bow/mid/stern, renders sailing GIFs.",
+    "description": "Animate ships by sampling the waves at the bow, midpoint and stern.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1386,8 +1285,7 @@
       "procedural-generation",
       "rendering",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "shotname",
@@ -1397,13 +1295,12 @@
     "topics": [
       "automation",
       "swift"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "silicon-cinema",
     "url": "https://github.com/efealtiparmakoglu/silicon-cinema",
-    "description": "From-scratch 32-bit CPU emulator, assembler and CIN compiler, running framebuffer programs rendered as GIFs.",
+    "description": "Write a program in CIN, compile it for a 32-bit CPU emulator and render its framebuffer as a GIF.",
     "language": "Python",
     "topics": [
       "assembler",
@@ -1412,36 +1309,33 @@
       "cpu-emulator",
       "python",
       "simulation"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "snake-tui",
     "url": "https://github.com/efealtiparmakoglu/snake-tui",
-    "description": "Classic snake in your terminal — unicode block rendering, two wall",
+    "description": "Terminal Snake with Unicode block graphics.",
     "language": "Go",
     "topics": [
       "game",
       "go"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "sortlab",
     "url": "https://github.com/efealtiparmakoglu/sortlab",
-    "description": "Benchmark pack for 12 sorting algorithms over 6 data patterns —",
+    "description": "Benchmark 12 sorting algorithms across six data patterns.",
     "language": "Rust",
     "topics": [
       "algorithms",
       "education",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "srec-tui",
     "url": "https://github.com/efealtiparmakoglu/srec-tui",
-    "description": "Screen capture to animated PNG — a from-scratch APNG encoder in Swift. Capture glue is macOS; the en",
+    "description": "Capture a macOS screen and encode it as an animated PNG in Swift.",
     "language": "Swift",
     "topics": [
       "cli",
@@ -1449,47 +1343,43 @@
       "png",
       "swift",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "stego-studio",
     "url": "https://github.com/efealtiparmakoglu/stego-studio",
-    "description": "Educational LSB steganography: hide text messages inside the least",
+    "description": "A visual demonstration of image steganography.",
     "language": "TypeScript",
     "topics": [
       "typescript",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "stopwatchd",
     "url": "https://github.com/efealtiparmakoglu/stopwatchd",
-    "description": "Per-project time tracking from the terminal — one JSON file, offline, zero dependencies.",
+    "description": "Track time by project from the terminal and save entries to a local JSON file.",
     "language": "Go",
     "topics": [
       "cli",
       "go",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "subtitle-tools",
     "url": "https://github.com/efealtiparmakoglu/subtitle-tools",
-    "description": "SRT/VTT toolkit in pure Python — shift, fps conversion, dual-language merge, overlap detection. Zero",
+    "description": "Retime SRT and VTT subtitles, merge two languages and check for overlaps.",
     "language": "Python",
     "topics": [
       "data",
       "python"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "sudoku-solver",
     "url": "https://github.com/efealtiparmakoglu/sudoku-solver",
-    "description": "Sudoku solver with constraint propagation + MRV backtracking,",
+    "description": "Solve Sudoku using constraint propagation and backtracking.",
     "language": "Python",
     "topics": [
       "algorithms",
@@ -1497,39 +1387,36 @@
       "puzzle",
       "python",
       "solver"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "sudoku-web",
     "url": "https://github.com/efealtiparmakoglu/sudoku-web",
-    "description": "Offline client-side sudoku: generator, solver, hints, pencil notes",
+    "description": "Generate and solve Sudoku puzzles offline with hints and pencil marks.",
     "language": "TypeScript",
     "topics": [
       "game",
       "puzzle",
       "solver",
       "typescript"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "syslog-lite",
     "url": "https://github.com/efealtiparmakoglu/syslog-lite",
-    "description": "UDP syslog collector in Go — RFC 5424 parsing, size-rotated files, severity filtering. Zero dependen",
+    "description": "Collect UDP syslog messages, filter by severity and rotate log files.",
     "language": "Go",
     "topics": [
       "go",
       "logging",
       "logs",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "tabular",
     "url": "https://github.com/efealtiparmakoglu/tabular",
-    "description": "CSV/TSV → SQLite importer in pure Python — conservative type inference, empty-value policies, schema",
+    "description": "Import CSV and TSV files into SQLite with type inference.",
     "language": "Python",
     "topics": [
       "csv",
@@ -1537,13 +1424,12 @@
       "python",
       "sql",
       "sqlite"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "terrain-cinema",
     "url": "https://github.com/efealtiparmakoglu/terrain-cinema",
-    "description": "🌑 The Moon from math — crater height functions (bowl/rim/ejecta), hard 0.5° sun with zero atmosphere, crater-free landing zone, blue Earth 2° wide. Blender Cycles.",
+    "description": "Generate a cratered lunar landscape and a landing zone for a Blender scene.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1556,59 +1442,54 @@
       "rendering",
       "simulation",
       "terrain"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "tetris-cli",
     "url": "https://github.com/efealtiparmakoglu/tetris-cli",
-    "description": "Terminal Tetris in C11 — real SRS rotation with wall kicks, 7-bag",
+    "description": "A terminal falling-block game written in C11.",
     "language": "C",
     "topics": [
       "c",
       "game",
       "puzzle"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "tftp-lite",
     "url": "https://github.com/efealtiparmakoglu/tftp-lite",
-    "description": "Minimal RFC 1350 TFTP client and server in C — hand-packed packets, lockstep block verification, ret",
+    "description": "A minimal TFTP client and server in C.",
     "language": "C",
     "topics": [
       "c",
       "networking",
       "systems"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "tinylang",
     "url": "https://github.com/efealtiparmakoglu/tinylang",
-    "description": "A small tree-walking interpreter in pure Rust — lexer, Pratt parser, closures, REPL. Zero dependenci",
+    "description": "A Rust interpreter with a Pratt parser, closures and a REPL.",
     "language": "Rust",
     "topics": [
       "developer-tools",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "todo-scanner",
     "url": "https://github.com/efealtiparmakoglu/todo-scanner",
-    "description": "Finds TODO, FIXME, HACK, XXX and NOTE comments in a source tree and",
+    "description": "Find TODO, FIXME and related comments in a source tree.",
     "language": "Rust",
     "topics": [
       "developer-tools",
       "rust"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "touchdown-cinema",
     "url": "https://github.com/efealtiparmakoglu/touchdown-cinema",
-    "description": "🌒 The landing — the suicide-burn integrator replayed in real time on the crater field; 48 frames of the final six seconds, regolith spray at the exact contact frame, Earth behind. Blender Cycles.",
+    "description": "Render the last six seconds of a lunar landing, including dust at touchdown.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1621,13 +1502,12 @@
       "rendering",
       "simulation",
       "volumetric"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "train-cinema",
     "url": "https://github.com/efealtiparmakoglu/train-cinema",
-    "description": "🚂 Functional steam locomotive from code — slider-crank kinematics, 90° quartered cranks, rigid side rods, piston stroke = 2r, gate-verified. Cycles.",
+    "description": "Model a steam locomotive in Blender and animate its pistons, cranks and connecting rods.",
     "language": "Python",
     "topics": [
       "3d",
@@ -1640,8 +1520,7 @@
       "rendering",
       "simulation",
       "steam-locomotive"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "treefind",
@@ -1653,8 +1532,7 @@
       "git",
       "go",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "ttyplot",
@@ -1665,8 +1543,7 @@
       "c",
       "cli",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "txt2pdf",
@@ -1678,28 +1555,18 @@
       "cli",
       "pdf",
       "terminal"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "unitx",
     "url": "https://github.com/efealtiparmakoglu/unitx",
-    "description": "A dimensional-analysis engine: unit conversion plus dimension",
+    "description": "Convert units and check physical dimensions.",
     "language": "Rust",
     "topics": [
       "algorithms",
       "education",
       "rust"
-    ],
-    "empty": false
-  },
-  {
-    "name": "vakit-app",
-    "url": "https://github.com/efealtiparmakoglu/vakit-app",
-    "description": "Vakit — namaz vakitleri, Kur’an ve ibadet rehberi web uygulaması",
-    "language": null,
-    "topics": [],
-    "empty": true
+    ]
   },
   {
     "name": "watermark-studio",
@@ -1714,8 +1581,7 @@
       "typescript",
       "watermark",
       "web"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "wavecraft",
@@ -1729,21 +1595,18 @@
       "realtime",
       "web-audio",
       "webgl2"
-    ],
-    "empty": false
+    ]
   },
   {
     "name": "wordfreq",
     "url": "https://github.com/efealtiparmakoglu/wordfreq",
-    "description": "Word frequency and n-gram analyzer — Unicode-aware tokenization, TR/EN stopwords, zero dependencies.",
+    "description": "Count words and n-grams with Unicode tokenization and Turkish and English stopword lists.",
     "language": "Python",
     "topics": [
       "cli",
-      "game",
+      "ngrams",
       "python",
-      "terminal",
-      "word-game"
-    ],
-    "empty": false
+      "text-analysis"
+    ]
   }
 ]
