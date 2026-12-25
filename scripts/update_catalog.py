@@ -12,6 +12,7 @@ from languages import render
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/repositories.json'
+SNAPSHOT_DATE = DATA.with_suffix('.date')
 FEATURED = [
     ('Wavecraft', 'wavecraft', 'Change the sea state and listen to the waves.'),
     ('Linkage Studio', 'linkage-studio', 'Build a walking mechanism in Blender.'),
@@ -40,7 +41,7 @@ def fetch(owner):
     return sorted(records, key=lambda r: r['name'])
 
 
-def catalog(owner, records):
+def catalog(owner, records, snapshot_date):
     groups = defaultdict(list)
     by_name = {}
     for repo in records:
@@ -63,7 +64,7 @@ def catalog(owner, records):
         if name in by_name:
             lines.append(f"| [{label}]({by_name[name]['url']}) | {description} |")
     lines += ['', '## Browse by language · Dile göre göz at', '',
-              f'**{len(records)} public repositories** · {date.today().isoformat()}', '']
+              f'**{len(records)} public repositories** · {snapshot_date.isoformat()}', '']
     for lang, repos in sorted(groups.items(), key=lambda item: (-len(item[1]), item[0])):
         lines += ['<details>', f'<summary><b>{lang}</b> · {len(repos)}</summary>', '']
         for repo in sorted(repos, key=lambda r: r['name'].lower()):
@@ -81,10 +82,14 @@ def main():
     owner = urlsplit(records[0]['url']).path.strip('/').split('/')[0]
     if args.refresh:
         records = fetch(owner)
-    markdown = catalog(owner, records)
+        snapshot_date = date.today()
+    else:
+        snapshot_date = date.fromisoformat(SNAPSHOT_DATE.read_text().strip())
+    markdown = catalog(owner, records, snapshot_date)
     render(records, ROOT)
     if args.refresh:
         DATA.write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n')
+        SNAPSHOT_DATE.write_text(snapshot_date.isoformat() + '\n')
     (ROOT / 'PROJECTS.md').write_text(markdown)
     print(f'Rendered {len(records)} public repositories.')
 
